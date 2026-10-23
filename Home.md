@@ -2,7 +2,8 @@
 
 Prometheus + Grafana observability for the AstroLumina Kubernetes lab: the `kube-prometheus-stack` Helm release (Prometheus, Grafana, Alertmanager, node-exporter, kube-state-metrics) in the `monitoring` namespace, per-environment ServiceMonitors scrapes of the three Node APIs and the Nginx frontend exporter, standalone `prometheus-adapter` custom metrics feeding the HPA scaling signal, and the four AstroLumina Grafana dashboards.
 
-> Note: the repository's `README.md` is currently an empty pointer; all operational content lives in `MONITORING.md` — the pages below are organized from that guide plus the tracked manifests.
+The repository README points here. Operational content is organized into the
+stack overview and runbooks below, including the complete installation guide.
 
 ## Pages
 
@@ -10,6 +11,7 @@ Prometheus + Grafana observability for the AstroLumina Kubernetes lab: the `kube
 |---|---|
 | [Stack](Stack) | Components, storage, routing, scrape wiring, custom metrics, dashboards |
 | [Runbooks](Runbooks) | Step-by-step install, day-2 operations, verification, starter queries |
+| [Full-Runbook](Full-Runbook) | Complete migrated installation and operations guide |
 
 ## Related repositories
 

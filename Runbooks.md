@@ -77,7 +77,7 @@ ssh "$K8S_CP_CONN" -- 'kubectl create secret generic prometheus-auth -n monitori
 unset PROMETHEUS_AUTH ESCAPED_AUTH
 ```
 
-The `IngressRoute`s + basicAuth `Middleware` (Grafana route deliberately has no basicAuth — its own login is the gate) are written locally with a quoted `'EOF'` heredoc and piped over SSH: `cat /tmp/monitoring-routes.yaml | ssh "$K8S_CP_CONN" -- "kubectl apply -f -"`. The full YAML is in `MONITORING.md` (Step 3). Then open:
+The `IngressRoute`s + basicAuth `Middleware` (Grafana route deliberately has no basicAuth — its own login is the gate) are written locally with a quoted `'EOF'` heredoc and piped over SSH: `cat /tmp/monitoring-routes.yaml | ssh "$K8S_CP_CONN" -- "kubectl apply -f -"`. The full YAML is in the [Full-Runbook](Full-Runbook) (Step 3). Then open:
 
 - `http://grafana.k8s.astrolumina.ro` — `admin` + Doppler password in plaintext form; preinstalled dashboards under "Kubernetes / Compute Resources / Cluster" plus the AstroLumina folder.
 - `http://prometheus.k8s.astrolumina.ro` — same password via Traefik basicAuth; Status → Targets shows what gets scraped.
